@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Own Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      line-height: 1.6;
+    }
+
+    header {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(135deg, #000, #1a1a1a);
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    h2::after {
+      content: '';
+      width: 60px;
+      height: 3px;
+      background: #fff;
+      position: absolute;
+      bottom: -10px;
+      left: 0;
+    }
+
+    .about p {
+      max-width: 700px;
+      font-size: 1.1rem;
+      opacity: 0.9;
+    }
+
+    .skills .skill {
+      margin-bottom: 20px;
+    }
+
+    .skill span {
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    .bar {
+      width: 100%;
+      height: 8px;
+      background: #333;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .bar div {
+      height: 100%;
+      background: #fff;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project {
+      padding: 20px;
+      border: 1px solid #333;
+      transition: 0.3s;
+    }
+
+    .project:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    .contact a {
+      display: inline-block;
+      margin-right: 20px;
+      color: #fff;
+      text-decoration: none;
+      border-bottom: 1px solid #fff;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 0.9rem;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      section {
+        padding: 60px 5%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div>
+      <h1>Salimov Abdulaziz</h1>
+      <p>16 y.o • Fashion / Design / Business mindset</p>
+    </div>
+  </header>
+
+  <section class="about">
+    <h2>Обо мне</h2>
+    <p>
+      Меня зовут Абдулазиз Салимов, мне 16 лет.  
+      Интересуюсь бизнесом, дизайном и креативной индустрией.  
+      Хочу развиваться в fashion-направлении, визуальном стиле и брендинге.  
+      Люблю рисовать, писать идеи и создавать уникальную атмосферу.
+    </p>
+  </section>
+
+  <section class="skills">
+    <h2>Навыки</h2>
+
+    <div class="skill">
+      <span>Fashion Design</span>
+      <div class="bar"><div style="width: 75%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Graphic / Visual Design</span>
+      <div class="bar"><div style="width: 80%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Business Thinking</span>
+      <div class="bar"><div style="width: 65%"></div></div>
+    </div>
+
+    <div class="skill">
+      <span>Creativity & Ideas</span>
+      <div class="bar"><div style="width: 90%"></div></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Проекты / Опыт</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Fashion Concept</h3>
+        <p>Идеи для собственного бренда одежды, стиль, философия.</p>
+      </div>
+      <div class="project">
+        <h3>Design Experiments</h3>
+        <p>Визуальные эксперименты, шрифты, минимализм.</p>
+      </div>
+      <div class="project">
+        <h3>Creative Writing</h3>
+        <p>Тексты, концепции, описание брендов.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact">
+    <h2>Контакты</h2>
+    <a href="#">Instagram</a>
+    <a href="#">Telegram</a>
+  </section>
+
+  <footer>
+    2026 Salimov Abdulaziz - Personal Portfolio
+  </footer>
+
+</body>
+</html>
